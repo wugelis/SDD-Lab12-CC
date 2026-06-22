@@ -1,0 +1,23 @@
+{
+  "workflow": "speckit",
+  "specName": "car rental booking",
+  "branch": "main",
+  "currentStep": "specify",
+  "status": "specified",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-06-22T08:25:07.912Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-06-22T08:29:03.464Z"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "companion-standard": {
+      "version": "1.0.0",
+      "source": "local",
+      "manifest_hash": "sha256:bfe636c7bdd3deba368c28677263e868ccff560c6a09ba5e3247ae6e12b6b46a",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {},
+      "registered_skills": [],
+      "installed_at": "2026-06-22T08:15:01.140367+00:00"
+    }
+  }
+}
