@@ -1,0 +1,41 @@
+@model IReadOnlyList<CarRentalSystem.Domain.Vehicle>
+@{
+    ViewData["Title"] = "可租用車型";
+}
+
+<h2 class="mb-4">可租用車型</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">目前沒有可租用的車型。</div>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        @foreach (var vehicle in Model)
+        {
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="badge bg-secondary mb-2">@vehicle.Category</span>
+                        <h5 class="card-title">@vehicle.Name</h5>
+                        <p class="card-text text-muted">每日租金</p>
+                        <p class="fs-4 fw-bold text-primary">NT$ @vehicle.DailyRate.ToString("N0")</p>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <a asp-action="Book" asp-route-vehicleId="@vehicle.Id"
+                               class="btn btn-primary w-100">選擇此車型</a>
+                        }
+                        else
+                        {
+                            <a asp-controller="Account" asp-action="Login"
+                               class="btn btn-outline-primary w-100">登入後預約</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

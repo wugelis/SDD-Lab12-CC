@@ -1,0 +1,48 @@
+@model IReadOnlyList<CarRentalSystem.Domain.Reservation>
+@{
+    ViewData["Title"] = "我的預約記錄";
+    var vehicles = ViewBag.Vehicles as Dictionary<int, CarRentalSystem.Domain.Vehicle>;
+}
+
+<h2 class="mb-4">我的預約記錄</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        您尚無預約記錄。<a asp-action="Index">前往預約</a>
+    </div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>車型</th>
+                    <th>類別</th>
+                    <th>開始日期</th>
+                    <th>結束日期</th>
+                    <th>天數</th>
+                    <th class="text-end">租金</th>
+                    <th>預約時間</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var r in Model)
+                {
+                    var vehicle = vehicles?.GetValueOrDefault(r.VehicleId);
+                    var days = r.EndDate.DayNumber - r.StartDate.DayNumber;
+                    <tr>
+                        <td>@(vehicle?.Name ?? "-")</td>
+                        <td><span class="badge bg-secondary">@(vehicle?.Category ?? "-")</span></td>
+                        <td>@r.StartDate.ToString("yyyy-MM-dd")</td>
+                        <td>@r.EndDate.ToString("yyyy-MM-dd")</td>
+                        <td>@days 天</td>
+                        <td class="text-end fw-bold">NT$ @r.TotalFee.ToString("N0")</td>
+                        <td class="text-muted small">@r.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

@@ -2,8 +2,8 @@
   "workflow": "speckit",
   "specName": "car rental booking",
   "branch": "main",
-  "currentStep": "specify",
-  "status": "specified",
+  "currentStep": "implement",
+  "status": "implementing",
   "history": [
     {
       "step": "specify",
@@ -18,6 +18,577 @@
       "kind": "complete",
       "by": "extension",
       "at": "2026-06-22T08:29:03.464Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-06-22T08:39:36.354Z"
+    },
+    {
+      "step": "plan",
+      "substep": "research",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:40:43Z"
+    },
+    {
+      "step": "plan",
+      "substep": "design",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:42:13Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:42:33.637Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-06-22T08:55:09.760Z"
+    },
+    {
+      "step": "tasks",
+      "substep": "generate",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:56:15Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:56:31.709Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-06-22T08:58:26.292Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:59:06.445Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T08:59:42.123Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:00:14.719Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:00:37.464Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T006",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:00:37.747Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T007",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:00:38.027Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T008",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:01:08.560Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T009",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:01:08.833Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T010",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:01:09.120Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T011",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:01:41.030Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T012",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:01:41.310Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T013",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:01:41.606Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T014",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:02:06.530Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T015",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:02:38.740Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T016",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:02:39.033Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T017",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:02:39.327Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T018",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:03:10.604Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T019",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:03:10.889Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T020",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:03:11.227Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T021",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:03:11.515Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T022",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:03:46.602Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T023",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:03:46.894Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:04:23.684Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T024",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:04:52.231Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T025",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:04:52.519Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T026",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:05:41.341Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T027",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:05:41.640Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T028",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:05:41.925Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T029",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:06:19.067Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T030",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:06:19.362Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T031",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:07:08.539Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T032",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:07:08.887Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T033",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:07:52.985Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T034",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-06-22T09:07:53.266Z"
     }
-  ]
+  ],
+  "currentTask": "T034",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "建立 ASP.NET Core 10 MVC 主專案 CarRentalSystem",
+      "files": [
+        "CarRentalSystem/CarRentalSystem.csproj",
+        "CarRentalSystem/Program.cs"
+      ]
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "建立 xUnit 測試專案並加入主專案參照",
+      "files": [
+        "CarRentalSystem.Tests/CarRentalSystem.Tests.csproj"
+      ]
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "安裝 BCrypt.Net-Next 與 Microsoft.AspNetCore.Mvc.Testing NuGet 套件",
+      "files": [
+        "CarRentalSystem/CarRentalSystem.csproj",
+        "CarRentalSystem.Tests/CarRentalSystem.Tests.csproj"
+      ]
+    },
+    "T005": {
+      "status": "DONE",
+      "did": "建立 Customer POCO 實體",
+      "files": [
+        "CarRentalSystem/Domain/Customer.cs"
+      ]
+    },
+    "T006": {
+      "status": "DONE",
+      "did": "建立 Vehicle POCO 實體",
+      "files": [
+        "CarRentalSystem/Domain/Vehicle.cs"
+      ]
+    },
+    "T007": {
+      "status": "DONE",
+      "did": "建立 Reservation POCO 實體",
+      "files": [
+        "CarRentalSystem/Domain/Reservation.cs"
+      ]
+    },
+    "T008": {
+      "status": "DONE",
+      "did": "建立 IAccountRepository 介面",
+      "files": [
+        "CarRentalSystem/Application/Accounts/IAccountRepository.cs"
+      ]
+    },
+    "T009": {
+      "status": "DONE",
+      "did": "建立 IVehicleRepository 介面",
+      "files": [
+        "CarRentalSystem/Application/Rentals/IVehicleRepository.cs"
+      ]
+    },
+    "T010": {
+      "status": "DONE",
+      "did": "建立 IReservationRepository 介面",
+      "files": [
+        "CarRentalSystem/Application/Rentals/IReservationRepository.cs"
+      ]
+    },
+    "T011": {
+      "status": "DONE",
+      "did": "建立 InMemoryAccountRepository，ConcurrentDictionary + lock 保護 Email 唯一性",
+      "files": [
+        "CarRentalSystem/Infrastructure/Repositories/InMemoryAccountRepository.cs"
+      ]
+    },
+    "T012": {
+      "status": "DONE",
+      "did": "建立 InMemoryVehicleRepository，含 3 筆 Seed Data",
+      "files": [
+        "CarRentalSystem/Infrastructure/Repositories/InMemoryVehicleRepository.cs"
+      ]
+    },
+    "T013": {
+      "status": "DONE",
+      "did": "建立 InMemoryReservationRepository，lock 保護衝突檢查與新增",
+      "files": [
+        "CarRentalSystem/Infrastructure/Repositories/InMemoryReservationRepository.cs"
+      ]
+    },
+    "T014": {
+      "status": "DONE",
+      "did": "設定 DI 容器（Singleton Repos、Scoped Services）與 Cookie Authentication",
+      "files": [
+        "CarRentalSystem/Program.cs"
+      ]
+    },
+    "T015": {
+      "status": "DONE",
+      "did": "建立 RegisterCustomerCommand DTO",
+      "files": [
+        "CarRentalSystem/Application/Accounts/Commands/RegisterCustomerCommand.cs"
+      ]
+    },
+    "T016": {
+      "status": "DONE",
+      "did": "建立 LoginCustomerCommand DTO",
+      "files": [
+        "CarRentalSystem/Application/Accounts/Commands/LoginCustomerCommand.cs"
+      ]
+    },
+    "T017": {
+      "status": "DONE",
+      "did": "建立 AccountService：Register（Email 驗證+BCrypt）與 Login（BCrypt 比對）",
+      "files": [
+        "CarRentalSystem/Application/Accounts/AccountService.cs"
+      ]
+    },
+    "T018": {
+      "status": "DONE",
+      "did": "建立 CreateReservationCommand DTO",
+      "files": [
+        "CarRentalSystem/Application/Rentals/Commands/CreateReservationCommand.cs"
+      ]
+    },
+    "T019": {
+      "status": "DONE",
+      "did": "建立 GetAvailableVehiclesQuery DTO",
+      "files": [
+        "CarRentalSystem/Application/Rentals/Queries/GetAvailableVehiclesQuery.cs"
+      ]
+    },
+    "T020": {
+      "status": "DONE",
+      "did": "建立 GetReservationHistoryQuery DTO",
+      "files": [
+        "CarRentalSystem/Application/Rentals/Queries/GetReservationHistoryQuery.cs"
+      ]
+    },
+    "T021": {
+      "status": "DONE",
+      "did": "建立 RentalService：GetVehicles、CalculateFee、CreateReservation（衝突防護）、GetHistory",
+      "files": [
+        "CarRentalSystem/Application/Rentals/RentalService.cs"
+      ]
+    },
+    "T022": {
+      "status": "DONE",
+      "did": "建立 AccountController：Register/Login/Logout，Cookie SignIn",
+      "files": [
+        "CarRentalSystem/Controllers/AccountController.cs"
+      ]
+    },
+    "T023": {
+      "status": "DONE",
+      "did": "建立 RentalController：Index/Book/History，[Authorize] 保護預約功能",
+      "files": [
+        "CarRentalSystem/Controllers/RentalController.cs"
+      ]
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "更新 _Layout.cshtml：Bootstrap 5.1 CDN、Navbar 含登入狀態與登出",
+      "files": [
+        "CarRentalSystem/Views/Shared/_Layout.cshtml"
+      ]
+    },
+    "T024": {
+      "status": "DONE",
+      "did": "建立 Register.cshtml：Bootstrap 5.1 表單（姓名、Email、密碼）",
+      "files": [
+        "CarRentalSystem/Views/Account/Register.cshtml"
+      ]
+    },
+    "T025": {
+      "status": "DONE",
+      "did": "建立 Login.cshtml：Bootstrap 5.1 表單（Email、密碼）",
+      "files": [
+        "CarRentalSystem/Views/Account/Login.cshtml"
+      ]
+    },
+    "T026": {
+      "status": "DONE",
+      "did": "建立 Rental/Index.cshtml：Bootstrap card grid 車型列表",
+      "files": [
+        "CarRentalSystem/Views/Rental/Index.cshtml"
+      ]
+    },
+    "T027": {
+      "status": "DONE",
+      "did": "建立 Rental/Book.cshtml：日期選擇器、即時計費、確認送出",
+      "files": [
+        "CarRentalSystem/Views/Rental/Book.cshtml"
+      ]
+    },
+    "T028": {
+      "status": "DONE",
+      "did": "建立 Rental/History.cshtml：預約記錄表格",
+      "files": [
+        "CarRentalSystem/Views/Rental/History.cshtml"
+      ]
+    },
+    "T029": {
+      "status": "DONE",
+      "did": "建立 _ValidationScriptsPartial.cshtml，引入 CDN jquery-validation",
+      "files": [
+        "CarRentalSystem/Views/Shared/_ValidationScriptsPartial.cshtml"
+      ]
+    },
+    "T030": {
+      "status": "DONE",
+      "did": "建立 rental-calculator.js：即時計算日費 × 天數",
+      "files": [
+        "CarRentalSystem/wwwroot/js/rental-calculator.js"
+      ]
+    },
+    "T031": {
+      "status": "DONE",
+      "did": "建立 AccountServiceTests：Register/Login 6 個單元測試",
+      "files": [
+        "CarRentalSystem.Tests/AccountServiceTests.cs"
+      ]
+    },
+    "T032": {
+      "status": "DONE",
+      "did": "建立 RentalServiceTests：CalculateFee/CreateReservation/GetHistory 7 個單元測試",
+      "files": [
+        "CarRentalSystem.Tests/RentalServiceTests.cs"
+      ]
+    },
+    "T033": {
+      "status": "DONE",
+      "did": "建立 AccountControllerTests：4 個 HTTP 整合測試（Register/Login 流程）",
+      "files": [
+        "CarRentalSystem.Tests/IntegrationTests/AccountControllerTests.cs"
+      ]
+    },
+    "T034": {
+      "status": "DONE",
+      "did": "建立 RentalControllerTests：5 個 HTTP 整合測試（車型列表/未登入導向/預約流程）",
+      "files": [
+        "CarRentalSystem.Tests/IntegrationTests/RentalControllerTests.cs"
+      ]
+    }
+  }
 }
